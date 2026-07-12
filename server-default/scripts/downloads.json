@@ -1,0 +1,46 @@
+{
+    "server.jar": {
+        "type": "github",
+        "repo": "vectrix-space/ignite",
+        "asset": "ignite[.]jar"
+    },
+    "paper.jar": {
+        "type": "fill",
+        "endpoint": "https://fill.papermc.io",
+        "project": "paper",
+        "version": "26.1.2"
+    },
+    "plugins": {
+        "external": {
+            "plugins/Essentials.jar": {
+                "type": "zip",
+                "url": "https://ci.ender.zone/job/EssentialsX/lastSuccessfulBuild/artifact/*zip*/archive.zip",
+                "extract": "archive/jars/EssentialsX-*.jar"
+            },
+            "plugins/FastAsyncWorldEdit.jar": {
+                "type": "zip",
+                "url": "https://ci.athion.net/job/FastAsyncWorldEdit/lastSuccessfulBuild/artifact/*zip*/archive.zip",
+                "extract": "archive/artifacts/FastAsyncWorldEdit-Paper-*.jar"
+            },
+            "plugins/Geyser.jar": {
+                "type": "url",
+                "url": "https://download.geysermc.org/v2/projects/geyser/versions/latest/builds/latest/downloads/spigot"
+            },
+            "plugins/ViaVersion.jar": {
+                "type": "zip",
+                "url": "https://ci.viaversion.com/job/ViaVersion/lastSuccessfulBuild/artifact/*zip*/archive.zip",
+                "extract": "archive/build/libs/ViaVersion-*.jar"
+            },
+            "plugins/ViaBackwards.jar": {
+                "type": "zip",
+                "url": "https://ci.viaversion.com/job/ViaBackwards/lastSuccessfulBuild/artifact/*zip*/archive.zip",
+                "extract": "archive/build/libs/ViaBackwards-*.jar"
+            },
+            "plugins/ViaRewind.jar": {
+                "type": "zip",
+                "url": "https://ci.viaversion.com/job/ViaRewind/lastSuccessfulBuild/artifact/*zip*/archive.zip",
+                "extract": "archive/build/libs/ViaRewind-*.jar"
+            }
+        }
+    }
+}

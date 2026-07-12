@@ -10,7 +10,7 @@
 if [ $auto_update = "true" ]; then
   cd ~/kaboom/
   git fetch origin --depth 1
-  git reset --hard origin/master
+  git reset --hard origin/main
   git reflog expire --expire=all --all
   git gc --prune=all
 fi

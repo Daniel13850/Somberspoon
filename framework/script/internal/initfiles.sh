@@ -4,7 +4,7 @@
 . ~/kaboom/config.env
 
 chmod -R 777 ~/kaboom/server/
-rm -rf ~/kaboom/server/*
+rm -rf ~/kaboom/server/
 cp -Tr ~/kaboom/server-default/ ~/kaboom/server/
 mkdir -p ~/kaboom/logs/
 mkdir -p ~/kaboom/schematics/

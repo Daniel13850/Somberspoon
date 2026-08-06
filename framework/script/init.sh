@@ -40,9 +40,9 @@ while [ "$NEXT_VERSION" -le "$VERSION" ]; do
             ;;
         4)
             echo "move the worls and warps folder content to server-default directly"
-            mv -n ~/worlds/* ~/server-default/worlds/
-            mv -n ~/warps/* ~/server-default/plugins/Essentials/warps/
-            rm -rf ~/worlds/ ~/warps/
+            mv -n ~/kaboom/worlds/* ~/kaboom/server-default/worlds/
+            mv -n ~/kaboom/warps/* ~/kaboom/server-default/plugins/Essentials/warps/
+            rm -rf ~/kaboom/worlds/ ~/kaboom/warps/
             ;;
     esac
 

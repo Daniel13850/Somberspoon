@@ -84,8 +84,8 @@ Then you need to switch again to your root user and set up a service:
 Make sure to change `somberspoon` if you named your user differently.
 Enable your service now with: `sudo systemctl enable --now somberspoon-webui`.
 ### Custom Map(s)
-If you want to use a custom Map, you can upload it into the `server-default\worlds` folder. Use the following world names:
+If you want to use a custom Map, you can upload it into the `~/kaboom/server-default/worlds` folder. Use the following world names:
 `world`: The default overworld map, where you spawn.
 `world_nether`, `world_the_end`: self-explanatory.
 `world_flatlands`: a flatland world, but you can use any other map too.
-If you have warp points for essentials too, you can upload these into the `server-default\plugins\Essentials\warps` folder and disable editing for players in the `config.env`.
+If you have warp points for essentials too, you can upload these into the `~/kaboom/server-default/plugins/Essentials/warps` folder and disable editing for players in the `config.env`.

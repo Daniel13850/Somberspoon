@@ -9,7 +9,7 @@
 cd ~/kaboom/
 
 # do important steps after updates (for example new configuration settings)
-VERSION=2
+VERSION=4
 if [ -f ".version" ]; then
     LAST_VERSION=$(cat ".version")
     if ! [ "$LAST_VERSION" -eq "$LAST_VERSION" ] 2>/dev/null; then
@@ -32,6 +32,17 @@ while [ "$NEXT_VERSION" -le "$VERSION" ]; do
             echo "download/update paper 26.1.2 and the non-kaboom plugins"
             cd ~/kaboom/server-default/ && ./scripts/update.sh
             ~/kaboom/framework/script/internal/initfiles.sh
+            ;;
+        3)
+            echo "download/update paper 26.2 and the non-kaboom plugins"
+            cd ~/kaboom/server-default/ && ./scripts/update.sh
+            ~/kaboom/framework/script/internal/initfiles.sh
+            ;;
+        4)
+            echo "move the worls and warps folder content to server-default directly"
+            mv -n ~/worlds/* ~/server-default/worlds/
+            mv -n ~/warps/* ~/server-default/plugins/Essentials/warps/
+            rm -rf ~/worlds/ ~/warps/
             ;;
     esac
 

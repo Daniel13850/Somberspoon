@@ -5,6 +5,7 @@ cache/
 /plugins/CommandSpy/state.bin
 /plugins/Essentials/userdata
 /plugins/Essentials/warps/*
+!/plugins/Essentials/warps/.gitkeep
 /plugins/Essentials/custom_items.yml
 /plugins/Essentials/items.json
 /plugins/Essentials/kits.yml
@@ -17,6 +18,7 @@ cache/
 /plugins/spark/tmp/
 /versions/
 /worlds/*
+!/worlds/.gitkeep
 /banned-ips.json
 /banned-players.json
 /ops.json

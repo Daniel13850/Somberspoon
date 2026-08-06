@@ -20,5 +20,3 @@ sed -i "0,/^[[:space:]]*webhook:/{s|^\([[:space:]]*\)webhook:.*|\1webhook: ${dis
 sed -i "0,/^[[:space:]]*essentials.delwarp:/{s|^\([[:space:]]*\)essentials.delwarp:.*|\1essentials.delwarp: ${allow_warp_editing}|}" ~/kaboom/server/permissions.yml
 sed -i "0,/^[[:space:]]*essentials.setwarp:/{s|^\([[:space:]]*\)essentials.setwarp:.*|\1essentials.setwarp: ${allow_warp_editing}|}" ~/kaboom/server/permissions.yml
 cp ~/kaboom/motd.txt ~/kaboom/server/plugins/Essentials/motd.txt
-cp -r ~/kaboom/worlds/ ~/kaboom/server/worlds/
-cp -r ~/kaboom/warps/ ~/kaboom/server/plugins/Essentials/warps/

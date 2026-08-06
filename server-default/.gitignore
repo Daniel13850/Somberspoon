@@ -4,7 +4,7 @@ cache/
 /logs/
 /plugins/CommandSpy/state.bin
 /plugins/Essentials/userdata
-/plugins/Essentials/warps/*
+/plugins/Essentials/warps/
 /plugins/Essentials/custom_items.yml
 /plugins/Essentials/items.json
 /plugins/Essentials/kits.yml

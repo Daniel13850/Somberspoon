@@ -8,7 +8,7 @@
         "type": "fill",
         "endpoint": "https://fill.papermc.io",
         "project": "paper",
-        "version": "26.1.2"
+        "version": "26.2"
     },
     "plugins": {
         "external": {

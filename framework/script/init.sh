@@ -34,8 +34,6 @@ while [ "$NEXT_VERSION" -le "$VERSION" ]; do
                 mv -n ~/kaboom/worlds/* ~/kaboom/server-default/worlds/
                 mv -n ~/kaboom/warps/* ~/kaboom/server-default/plugins/Essentials/warps/
                 rm -rf ~/kaboom/worlds/ ~/kaboom/warps/
-            else
-                echo "skipping step 4: worlds or warps folder does not exist"
             fi
             ;;
         5)

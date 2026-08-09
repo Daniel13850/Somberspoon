@@ -35,7 +35,7 @@ while [ "$NEXT_VERSION" -le "$VERSION" ]; do
             rm -rf ~/kaboom/worlds/ ~/kaboom/warps/
             ;;
         5)
-            echo "download/update paper 26.2 and the non-kaboom plugins"
+            echo "download/update paper 26.2 and the plugins"
             cd ~/kaboom/server-default/ && ./scripts/update.sh
             ~/kaboom/framework/script/internal/initfiles.sh
             ;;

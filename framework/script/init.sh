@@ -29,10 +29,14 @@ while [ "$NEXT_VERSION" -le "$VERSION" ]; do
             cd ~/kaboom/framework/vendor/ && ./generate_jre.sh
             ;;
         4)
-            echo "move the worls and warps folder content to server-default directly"
-            mv -n ~/kaboom/worlds/* ~/kaboom/server-default/worlds/
-            mv -n ~/kaboom/warps/* ~/kaboom/server-default/plugins/Essentials/warps/
-            rm -rf ~/kaboom/worlds/ ~/kaboom/warps/
+            if [ -d "~/kaboom/worlds" ] && [ -d "~/kaboom/warps" ]; then
+                echo "move the worlds and warps folder content to server-default directly"
+                mv -n ~/kaboom/worlds/* ~/kaboom/server-default/worlds/
+                mv -n ~/kaboom/warps/* ~/kaboom/server-default/plugins/Essentials/warps/
+                rm -rf ~/kaboom/worlds/ ~/kaboom/warps/
+            else
+                echo "skipping step 4: worlds or warps folder does not exist"
+            fi
             ;;
         5)
             echo "download/update paper 26.2 and the plugins"

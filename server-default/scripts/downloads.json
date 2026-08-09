@@ -1,8 +1,7 @@
 {
     "server.jar": {
-        "type": "github",
-        "repo": "vectrix-space/ignite",
-        "asset": "ignite[.]jar"
+        "type": "url",
+        "url": "https://github.com/vectrix-space/ignite/releases/latest/download/ignite.jar"
     },
     "paper.jar": {
         "type": "fill",
